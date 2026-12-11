@@ -102,7 +102,7 @@
     <line x1="298" y1="114" x2="808" y2="114" stroke="#d5c4a1" stroke-width="1"/>
 
     <text x="298" y="138"><tspan fill="#2aa198" font-weight="700">Name</tspan><tspan fill="#93a1a1">       : </tspan><tspan fill="#073642" font-weight="600">Mohanapriyan P</tspan></text>
-    <text x="298" y="160"><tspan fill="#2aa198" font-weight="700">Role</tspan><tspan fill="#93a1a1">       : </tspan><tspan fill="#3c3836">Backend &amp; Systems Engineer</tspan></text>
+    <text x="298" y="160"><tspan fill="#2aa198" font-weight="700">Role</tspan><tspan fill="#93a1a1">       : </tspan><tspan fill="#3c3836">Systems &amp; Hardware Engineer</tspan></text>
     <text x="298" y="182"><tspan fill="#2aa198" font-weight="700">Focus</tspan><tspan fill="#93a1a1">      : </tspan><tspan fill="#3c3836">FPGA, Verilog, RISC-V, Digital Systems</tspan></text>
     <text x="298" y="204"><tspan fill="#2aa198" font-weight="700">Uptime</tspan><tspan fill="#93a1a1">     : </tspan><tspan fill="#79740e">1 year, 8 months on GitHub</tspan></text>
     <text x="298" y="226"><tspan fill="#2aa198" font-weight="700">Languages</tspan><tspan fill="#93a1a1">  : </tspan><tspan fill="#3c3836">Verilog (92%), C (3%), Tcl, TL-Verilog, Python</tspan></text>

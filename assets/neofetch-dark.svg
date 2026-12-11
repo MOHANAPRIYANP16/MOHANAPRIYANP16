@@ -110,7 +110,7 @@
     <line x1="298" y1="114" x2="808" y2="114" stroke="#2f3549" stroke-width="1"/>
 
     <text x="298" y="138"><tspan fill="#7dcfff" font-weight="700">Name</tspan><tspan fill="#565f89">       : </tspan><tspan fill="#e0e8ff" font-weight="600">Mohanapriyan P</tspan></text>
-    <text x="298" y="160"><tspan fill="#7dcfff" font-weight="700">Role</tspan><tspan fill="#565f89">       : </tspan><tspan fill="#c0caf5">Backend &amp; Systems Engineer</tspan></text>
+    <text x="298" y="160"><tspan fill="#7dcfff" font-weight="700">Role</tspan><tspan fill="#565f89">       : </tspan><tspan fill="#c0caf5">Systems &amp; Hardware Engineer</tspan></text>
     <text x="298" y="182"><tspan fill="#7dcfff" font-weight="700">Focus</tspan><tspan fill="#565f89">      : </tspan><tspan fill="#c0caf5">FPGA, Verilog, RISC-V, Digital Systems</tspan></text>
     <text x="298" y="204"><tspan fill="#7dcfff" font-weight="700">Uptime</tspan><tspan fill="#565f89">     : </tspan><tspan fill="#9ece6a">1 year, 8 months on GitHub</tspan></text>
     <text x="298" y="226"><tspan fill="#7dcfff" font-weight="700">Languages</tspan><tspan fill="#565f89">  : </tspan><tspan fill="#c0caf5">Verilog (92%), C (3%), Tcl, TL-Verilog, Python</tspan></text>

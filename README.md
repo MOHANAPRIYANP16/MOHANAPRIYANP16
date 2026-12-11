@@ -11,8 +11,8 @@
 
 <a href="https://github.com/MOHANAPRIYANP16?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Backend+%26+Systems+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=268BD2&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Backend+%26+Systems+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" width="100%" alt="Animated typing header: Hi, I am MOHAN, Welcome to my arena" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Systems+%26+Hardware+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=268BD2&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Systems+%26+Hardware+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" width="100%" alt="Animated typing header: Hi, I am MOHAN, Welcome to my arena" />
   </picture>
 </a>
 
@@ -110,16 +110,22 @@
 
 ### `$ btop --github-telemetry`
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOHANAPRIYANP16&theme=tokyonight" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOHANAPRIYANP16&theme=solarized" height="185" alt="GitHub statistics card for MOHANAPRIYANP16" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MOHANAPRIYANP16&theme=tokyonight&background=16161e&border=2f3549&ring=7aa2f7&fire=e0af68&currStreakLabel=9ece6a" />
-    <img src="https://streak-stats.demolab.com/?user=MOHANAPRIYANP16&theme=solarized-light&background=fdf6e3&border=d5c4a1&ring=268bd2&fire=b58900&currStreakLabel=79740e" height="185" alt="GitHub contribution streak card for MOHANAPRIYANP16" />
-  </picture>
-</div>
+<table>
+  <tr>
+    <td align="center" width="40%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOHANAPRIYANP16&theme=tokyonight" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOHANAPRIYANP16&theme=solarized" width="100%" alt="GitHub statistics card for MOHANAPRIYANP16" />
+      </picture>
+    </td>
+    <td align="center" width="60%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MOHANAPRIYANP16&theme=tokyonight&background=16161e&border=2f3549&ring=7aa2f7&fire=e0af68&currStreakLabel=9ece6a" />
+        <img src="https://streak-stats.demolab.com/?user=MOHANAPRIYANP16&theme=solarized-light&background=fdf6e3&border=d5c4a1&ring=268bd2&fire=b58900&currStreakLabel=79740e" width="100%" alt="GitHub contribution streak card for MOHANAPRIYANP16" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <picture>
