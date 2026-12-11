@@ -9,13 +9,6 @@
   Hi <img src="assets/hi-wave.svg" width="32" height="32" align="absmiddle" alt="Waving hello icon" /> I am MOHAN — Welcome to my arena
 </h2>
 
-<a href="https://github.com/MOHANAPRIYANP16?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Systems+%26+Hardware+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=268BD2&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Systems+%26+Hardware+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" width="100%" alt="Animated typing header: Hi, I am MOHAN, Welcome to my arena" />
-  </picture>
-</a>
-
 <p>
   <a href="https://github.com/MOHANAPRIYANP16?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-18_Public_Repos-7aa2f7?style=for-the-badge&logo=github&logoColor=16161e" alt="Explore 18 GitHub repositories" />
