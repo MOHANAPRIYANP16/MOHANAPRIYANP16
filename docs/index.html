@@ -904,6 +904,51 @@
         gap: 0.6rem;
       }
     }
+
+    /* Arena Welcome Hero */
+    .arena-hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .arena-hi-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .arena-title {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+      color: var(--text-bright);
+    }
+
+    .arena-sub {
+      margin: 0.45rem 0 0;
+      font-size: 0.88rem;
+      color: var(--accent-cyan);
+    }
+
+    .arena-wave-icon {
+      width: 38px;
+      height: 38px;
+      display: inline-block;
+      transform-origin: 65% 80%;
+      animation: hiWave 1.4s ease-in-out infinite;
+    }
+
+    @keyframes hiWave {
+      0%, 100% { transform: rotate(-8deg); }
+      50% { transform: rotate(16deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .arena-wave-icon { animation: none !important; }
+    }
   </style>
 </head>
 <body>
@@ -938,6 +983,38 @@
   </header>
 
   <main class="workspace">
+    <!-- Arena Welcome Hero -->
+    <section class="terminal-window reveal" id="welcome" aria-label="Introduction">
+      <div class="terminal-header">
+        <div class="terminal-header-left">
+          <span class="dot dot--red" aria-hidden="true"></span>
+          <span class="dot dot--yellow" aria-hidden="true"></span>
+          <span class="dot dot--green" aria-hidden="true"></span>
+          <span class="terminal-tab">mohan@arena — ~/welcome.sh</span>
+        </div>
+        <span class="terminal-badge">● arena online</span>
+      </div>
+      <div class="terminal-body">
+        <div class="prompt-line">
+          <span class="prompt-user">mohan@fpga-arena</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-sep">$</span>
+          <span class="prompt-cmd" data-type="./enter_arena.sh --mode=silicon">./enter_arena.sh --mode=silicon</span>
+        </div>
+        <div class="arena-hero">
+          <div>
+            <div class="arena-hi-row">
+              <h1 class="arena-title">Hi</h1>
+              <svg class="arena-wave-icon" viewBox="0 0 64 64" role="img" aria-label="Waving hello icon">
+                <path d="M24 34 L20 20 C19.3 17.8 22.4 16.7 23.4 18.8 L27.5 28.5 L26.5 14.5 C26.3 12.2 29.7 11.9 30.1 14.2 L32 27.5 L34.2 13.5 C34.6 11.2 38 11.7 37.7 14 L36.4 28 L40.5 17.5 C41.4 15.4 44.5 16.6 43.7 18.8 L39.2 31.5 L44.2 27.2 C46 25.7 48.3 28.2 46.7 30.1 L39.8 39.5 C37.4 43.2 33.8 46.2 29.2 46 C24.6 45.8 21.8 42.3 20.6 38.2 L18.5 31.2 C17.8 29 20.8 27.9 21.8 29.9 L24 34 Z" fill="#f5b041" stroke="#b7791f" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+              <h1 class="arena-title">I am MOHAN — Welcome to my arena</h1>
+            </div>
+            <p class="arena-sub">Backend &amp; Systems Engineer · FPGA · Verilog · RISC-V · RTL-to-GDSII</p>
+          </div>
+          <a class="btn-link" href="https://github.com/MOHANAPRIYANP16?tab=repositories" target="_blank" rel="noopener noreferrer">Explore 18 Repos →</a>
+        </div>
+      </div>
+    </section>
+
     <!-- Neofetch & Telemetry -->
     <section class="terminal-window reveal" id="neofetch" aria-labelledby="neofetch-heading">
       <div class="terminal-header">
@@ -1079,7 +1156,7 @@
               <span class="pill">Verilog HDL</span>
               <span class="pill">I2C Master FSM</span>
             </div>
-            <a class="btn-link" href="https://github.com/MOHANAPRIYANP16/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini" target="_blank" rel="noopener noreferrer">
+            <a class="btn-link" href="https://github.com/MOHAMMEDRIYAJ/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini" target="_blank" rel="noopener noreferrer">
               View Repository →
             </a>
           </div>
@@ -1137,7 +1214,7 @@
                 <span class="project-perm">drwx</span>
                 <span class="project-stars">★ 4</span>
               </div>
-              <a class="project-name" href="https://github.com/MOHANAPRIYANP16/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini" target="_blank" rel="noopener noreferrer">I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini/</a>
+              <a class="project-name" href="https://github.com/MOHAMMEDRIYAJ/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini" target="_blank" rel="noopener noreferrer">I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini/</a>
               <p class="project-desc">FPGA-based SSD1306 OLED (0.96", 128×64) I2C interface. Featured project.</p>
             </div>
             <div class="project-meta"><span>Verilog</span><span>·</span><span>FPGA</span><span>·</span><span>I2C</span></div>
@@ -1490,16 +1567,16 @@
         var nodes = [
           { id: 'mp', label: 'MP', fullName: 'MOHANAPRIYANP16', desc: 'GitHub core node · 18 repositories', stars: 0, nx: 0.47, ny: 0.58, r: 21, group: 'core', url: 'https://github.com/MOHANAPRIYANP16' },
           { id: 've', label: 'Ve', fullName: 'Verilog (~92%)', desc: 'Primary HDL hub connecting RTL, FPGA & RISC-V repos', stars: 0, nx: 0.55, ny: 0.42, r: 22, group: 'verilog', url: 'https://github.com/MOHANAPRIYANP16?tab=repositories&language=verilog' },
-          { id: 'oled', label: 'I2C-SSD1306-OLED...', fullName: 'I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini', desc: 'FPGA-based SSD1306 OLED (0.96", 128×64) I2C interface · Featured', stars: 4, nx: 0.50, ny: 0.21, r: 15, group: 'featured', url: 'https://github.com/MOHANAPRIYANP16/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini' },
+          { id: 'oled', label: 'I2C-SSD1306-OLED...', fullName: 'I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini', desc: 'FPGA-based SSD1306 OLED (0.96", 128×64) I2C interface · Featured', stars: 4, nx: 0.50, ny: 0.21, r: 15, group: 'featured', url: 'https://github.com/MOHAMMEDRIYAJ/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini' },
           { id: 'rv_single', label: 'RISC_v_single_cycle', fullName: 'RISC_v_single_cycle', desc: 'Single-cycle RISC-V processor datapath & control', stars: 0, nx: 0.22, ny: 0.25, r: 9.5, group: 'verilog', url: 'https://github.com/MOHANAPRIYANP16/RISC_v_single_cycle' },
-          { id: 'w5', label: 'Week-5-VSD-RISC-V...', fullName: 'Week-5-VSD-RISC-V-Tapeout', desc: 'RISC-V SoC design & verification milestone', stars: 0, nx: 0.13, ny: 0.44, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16' },
-          { id: 'uart_p', label: 'Uart-Protocol', fullName: 'Uart-Protocol', desc: 'Serial UART transmitter & receiver RTL', stars: 0, nx: 0.29, ny: 0.52, r: 8.5, group: 'cyan', url: 'https://github.com/MOHANAPRIYANP16' },
-          { id: 'verilator', label: 'verilator-install...', fullName: 'verilator-installation', desc: 'Open-source Verilog simulator setup & tooling', stars: 0, nx: 0.14, ny: 0.67, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16' },
+          { id: 'w5', label: 'Week-5-VSD-RISC-V...', fullName: 'Week-5-VSD-RISC-V-Tapeout-Program-', desc: 'RISC-V SoC design & verification milestone', stars: 0, nx: 0.13, ny: 0.44, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16/Week-5-VSD-RISC-V-Tapeout-Program-' },
+          { id: 'uart_p', label: 'Uart-Protocol', fullName: 'Uart-Protocol', desc: 'Serial UART transmitter & receiver RTL', stars: 0, nx: 0.29, ny: 0.52, r: 8.5, group: 'cyan', url: 'https://github.com/MOHANAPRIYANP16/Uart-Protocol' },
+          { id: 'verilator', label: 'verilator-install...', fullName: 'verilator-installation-guide', desc: 'Open-source Verilog simulator setup & tooling', stars: 0, nx: 0.14, ny: 0.67, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16/verilator-installation-guide' },
           { id: 'kalam_r', label: 'kalam_repo', fullName: 'kalam_repo', desc: 'Digital design & hardware coursework repository', stars: 0, nx: 0.25, ny: 0.84, r: 8.5, group: 'core', url: 'https://github.com/MOHANAPRIYANP16/kalam_repo' },
-          { id: 'counter', label: 'N-bit-up-down-counter', fullName: 'N-bit-up-down-counter', desc: 'Parameterized synchronous counter in Verilog', stars: 0, nx: 0.43, ny: 0.87, r: 8, group: 'verilog', url: 'https://github.com/MOHANAPRIYANP16' },
-          { id: 'w6', label: 'Week-6-VSD-RISC-V...', fullName: 'Week-6-VSD-RISC-V-Tapeout', desc: 'RISC-V RTL integration & synthesis stage', stars: 0, nx: 0.63, ny: 0.86, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16' },
+          { id: 'counter', label: 'N-bit-up-down-counter', fullName: 'N-bit-up-down-counter', desc: 'Parameterized synchronous counter in Verilog', stars: 0, nx: 0.43, ny: 0.87, r: 8, group: 'verilog', url: 'https://github.com/MOHANAPRIYANP16/N-bit-up-down-counter' },
+          { id: 'w6', label: 'Week-6-VSD-RISC-V...', fullName: 'Week-6-VSD-RISC-V-Tapeout-Program-', desc: 'RISC-V RTL integration & synthesis stage', stars: 0, nx: 0.63, ny: 0.86, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16/Week-6-VSD-RISC-V-Tapeout-Program-' },
           { id: 'uart_gds', label: 'uart_rtltogdsi', fullName: 'uart_rtltogdsi', desc: 'UART design taken from RTL to GDSII physical layout', stars: 0, nx: 0.79, ny: 0.76, r: 9.5, group: 'asic', url: 'https://github.com/MOHANAPRIYANP16/uart_rtltogdsi' },
-          { id: 'w7', label: 'Week-7-VSD-RISC-V...', fullName: 'Week-7-VSD-RISC-V-Tapeout', desc: 'RISC-V tapeout physical design stage', stars: 0, nx: 0.87, ny: 0.57, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16' },
+          { id: 'w7', label: 'Week-7-VSD-RISC-V...', fullName: 'Week-7-VSD-RISC-V-Tapeout-Program-', desc: 'RISC-V tapeout physical design stage', stars: 0, nx: 0.87, ny: 0.57, r: 7.5, group: 'muted', url: 'https://github.com/MOHANAPRIYANP16/Week-7-VSD-RISC-V-Tapeout-Program-' },
           { id: 'rv32', label: 'zero_error_rv32', fullName: 'zero_error_rv32', desc: 'RISC-V RV32 core implemented in Verilog HDL', stars: 0, nx: 0.82, ny: 0.36, r: 9.5, group: 'verilog', url: 'https://github.com/MOHANAPRIYANP16/zero_error_rv32' },
           { id: 'kalam_a', label: 'kalam_assignments', fullName: 'kalam_assignments', desc: 'Digital systems & Verilog coursework assignments', stars: 0, nx: 0.75, ny: 0.20, r: 8.5, group: 'core', url: 'https://github.com/MOHANAPRIYANP16/kalam_assignments' }
         ];

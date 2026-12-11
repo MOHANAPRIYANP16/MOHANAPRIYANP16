@@ -1,23 +1,30 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:16161e,50:1f2335,100:24283b&height=115&section=header&text=mohanapriyanp16%40fpga-node&fontSize=24&fontColor=7aa2f7&fontAlignY=38&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fdf6e3,50:eee8d5,100:e6dfc8&height=115&section=header&text=mohanapriyanp16%40fpga-node&fontSize=24&fontColor=268bd2&fontAlignY=38&animation=fadeIn" width="100%" alt="Animated Linux workstation wave header for mohanapriyanp16" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img src="assets/hero-light.svg" width="100%" alt="Welcome to Mohan's Systems and Silicon Arena" />
 </picture>
 
-<a href="https://mohanapriyanp16.github.io/MOHANAPRIYANP16/">
+<h2>
+  Hi <img src="assets/hi-wave.svg" width="32" height="32" align="absmiddle" alt="Waving hello icon" /> I am MOHAN — Welcome to my arena
+</h2>
+
+<a href="https://github.com/MOHANAPRIYANP16?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=720&lines=Mohanapriyan+P+%7C+Backend+%26+Systems+Engineer;FPGA+%C2%B7+Verilog+%C2%B7+RISC-V+%C2%B7+Digital+Systems;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Tooling" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=268BD2&center=true&vCenter=true&width=720&lines=Mohanapriyan+P+%7C+Backend+%26+Systems+Engineer;FPGA+%C2%B7+Verilog+%C2%B7+RISC-V+%C2%B7+Digital+Systems;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Tooling" width="100%" alt="Animated typing header: Mohanapriyan P, Backend and Systems Engineer focused on FPGA, Verilog, and RISC-V" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Backend+%26+Systems+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=268BD2&center=true&vCenter=true&width=720&lines=Hi%2C+I+am+MOHAN+%E2%80%94+Welcome+to+my+arena;Backend+%26+Systems+Engineer+%7C+FPGA+%C2%B7+Verilog+%C2%B7+RISC-V;RTL-to-GDSII+%C2%B7+Embedded+Hardware+%26+Digital+Systems" width="100%" alt="Animated typing header: Hi, I am MOHAN, Welcome to my arena" />
   </picture>
 </a>
 
 <p>
-  <a href="https://mohanapriyanp16.github.io/MOHANAPRIYANP16/">
-    <img src="https://img.shields.io/badge/Interactive_Version-Open_Terminal_Portfolio-7aa2f7?style=for-the-badge&logo=linux&logoColor=16161e" alt="Interactive version on GitHub Pages" />
+  <a href="https://github.com/MOHANAPRIYANP16?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-18_Public_Repos-7aa2f7?style=for-the-badge&logo=github&logoColor=16161e" alt="Explore 18 GitHub repositories" />
   </a>
-  <a href="https://mohanapriyanp16.github.io/MOHANAPRIYANP16/">
-    <img src="https://img.shields.io/badge/Switch_Theme-Dark_%2F_Light-9ece6a?style=for-the-badge&logo=gnubash&logoColor=16161e" alt="Switch theme on the interactive GitHub Pages site" />
+  <a href="https://github.com/MOHAMMEDRIYAJ/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini">
+    <img src="https://img.shields.io/badge/Featured_FPGA-SSD1306_OLED_%E2%98%854-e0af68?style=for-the-badge&logo=riscv&logoColor=16161e" alt="Featured FPGA SSD1306 OLED project" />
+  </a>
+  <a href="https://github.com/MOHANAPRIYANP16/zero_error_rv32">
+    <img src="https://img.shields.io/badge/RISC--V_Core-zero__error__rv32-9ece6a?style=for-the-badge&logo=linux&logoColor=16161e" alt="RISC-V RV32 core repository" />
   </a>
 </p>
 
@@ -34,6 +41,15 @@
   </picture>
 </div>
 
+### `$ make flow TARGET=riscv32_fpga`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg" />
+    <img src="assets/pipeline-light.svg" width="100%" alt="Animated RTL-to-Silicon arena pipeline: RTL Design, Simulation, Synthesis, and GDSII or FPGA" />
+  </picture>
+</div>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
@@ -44,7 +60,7 @@
 ### `$ ./inspect --featured`
 
 <div align="center">
-  <a href="https://github.com/MOHANAPRIYANP16/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini">
+  <a href="https://github.com/MOHAMMEDRIYAJ/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/featured-dark.svg" />
       <img src="assets/featured-light.svg" width="100%" alt="Featured project card: I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini with 4 stars" />
@@ -61,16 +77,19 @@
   </picture>
 </div>
 
-- **`drwx`** [**`I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini`**](https://github.com/MOHANAPRIYANP16/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini) — FPGA-based SSD1306 OLED (0.96", 128×64) I2C interface (`★ 4` · Featured)
+- **`drwx`** [**`I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini`**](https://github.com/MOHAMMEDRIYAJ/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini) — FPGA-based SSD1306 OLED (0.96", 128×64) I2C interface (`★ 4` · Featured)
 - **`drwx`** [**`zero_error_rv32`**](https://github.com/MOHANAPRIYANP16/zero_error_rv32) — RISC-V RV32 core
 - **`drwx`** [**`RISC_v_single_cycle`**](https://github.com/MOHANAPRIYANP16/RISC_v_single_cycle) — Single-cycle RISC-V processor
 - **`drwx`** [**`uart_rtltogdsi`**](https://github.com/MOHANAPRIYANP16/uart_rtltogdsi) — UART design taken from RTL to GDSII
 - **`drwx`** [**`kalam_repo`**](https://github.com/MOHANAPRIYANP16/kalam_repo) & [**`kalam_assignments`**](https://github.com/MOHANAPRIYANP16/kalam_assignments) — Digital design and hardware coursework repositories
 
 <details>
-<summary><code>$ tree -L 1 ~/projects --info</code> (open interactive neural project map)</summary>
+<summary><code>$ tree -L 1 ~/projects --more</code> (additional tapeout &amp; tooling repos)</summary>
 <br />
-Explore the interactive neural network graph with live hover inspection, scroll reveals, animated counters, and manual Dark/Light theme switching on the <a href="https://mohanapriyanp16.github.io/MOHANAPRIYANP16/"><strong>GitHub Pages Interactive Portfolio</strong></a>.
+
+- [`Uart-Protocol`](https://github.com/MOHANAPRIYANP16/Uart-Protocol) · [`N-bit-up-down-counter`](https://github.com/MOHANAPRIYANP16/N-bit-up-down-counter) · [`verilator-installation-guide`](https://github.com/MOHANAPRIYANP16/verilator-installation-guide)
+- VSD RISC-V Tapeout stages: [`Week-5`](https://github.com/MOHANAPRIYANP16/Week-5-VSD-RISC-V-Tapeout-Program-) · [`Week-6`](https://github.com/MOHANAPRIYANP16/Week-6-VSD-RISC-V-Tapeout-Program-) · [`Week-7`](https://github.com/MOHANAPRIYANP16/Week-7-VSD-RISC-V-Tapeout-Program-)
+
 </details>
 
 <div align="center">
@@ -135,11 +154,11 @@ Explore the interactive neural network graph with live hover inspection, scroll 
 <a href="https://github.com/MOHANAPRIYANP16">
   <img src="https://img.shields.io/badge/GitHub-MOHANAPRIYANP16-16161e?style=for-the-badge&logo=github&logoColor=c0caf5" alt="GitHub profile MOHANAPRIYANP16" />
 </a>
-<a href="https://mohanapriyanp16.github.io/MOHANAPRIYANP16/">
-  <img src="https://img.shields.io/badge/Portfolio-Live_Pages_Site-7aa2f7?style=for-the-badge&logo=gnubash&logoColor=16161e" alt="Interactive terminal portfolio site" />
+<a href="https://github.com/MOHANAPRIYANP16?tab=repositories">
+  <img src="https://img.shields.io/badge/All_Repos-Browse_Arena-7aa2f7?style=for-the-badge&logo=gnubash&logoColor=16161e" alt="Browse all repositories on GitHub" />
 </a>
 
-<p><sub>EOF · Built for FPGA, RISC-V, and systems engineering · <code>mohanapriyanp16@github:~$ exit</code></sub></p>
+<p><sub>EOF · Built for FPGA, RISC-V, and systems engineering · <code>mohan@arena:~$ exit</code></sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:16161e,50:1f2335,100:24283b&height=85&section=footer" />
