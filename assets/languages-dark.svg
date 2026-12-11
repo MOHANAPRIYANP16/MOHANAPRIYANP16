@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 288" width="840" height="288" role="img" aria-label="Programming languages bar chart: Verilog 92%, C 3%, Tcl 1%, TL-Verilog 1%, Python 1% (dark theme)">
+  <defs>
+    <linearGradient id="lang-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16161e"/>
+      <stop offset="100%" stop-color="#1a1b26"/>
+    </linearGradient>
+    <linearGradient id="bar-verilog-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="832" height="280" rx="12" fill="url(#lang-bg-dark)" stroke="#2f3549" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M4 16 C4 9.4 9.4 4 16 4 L824 4 C830.6 4 836 9.4 836 16 L836 40 L4 40 Z" fill="#24283b"/>
+  <line x1="4" y1="40" x2="836" y2="40" stroke="#2f3549" stroke-width="1"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="420" y="26" text-anchor="middle" fill="#787c99" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">mohanapriyanp16@fpga-node: ~/languages.txt</text>
+
+  <!-- Prompt -->
+  <text x="24" y="66" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <tspan fill="#9ece6a" font-weight="700">$</tspan>
+    <tspan fill="#c0caf5"> cat languages.txt</tspan>
+  </text>
+  <rect x="180" y="53" width="8" height="16" rx="1.5" fill="#9ece6a">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Language Rows -->
+  <g font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <!-- Verilog 92% -->
+    <circle cx="32" cy="100" r="5" fill="#7aa2f7"/>
+    <text x="46" y="104" fill="#e0e8ff" font-weight="600">Verilog</text>
+    <rect x="175" y="93" width="560" height="14" rx="7" fill="#24283b"/>
+    <rect x="175" y="93" width="515" height="14" rx="7" fill="url(#bar-verilog-dark)">
+      <animate attributeName="width" from="0" to="515" dur="1.1s" fill="freeze"/>
+    </rect>
+    <text x="752" y="104" fill="#c0caf5" font-weight="600">~92%</text>
+
+    <!-- C 3% -->
+    <circle cx="32" cy="134" r="5" fill="#9ece6a"/>
+    <text x="46" y="138" fill="#e0e8ff" font-weight="600">C</text>
+    <rect x="175" y="127" width="560" height="14" rx="7" fill="#24283b"/>
+    <rect x="175" y="127" width="20" height="14" rx="7" fill="#9ece6a">
+      <animate attributeName="width" from="0" to="20" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="752" y="138" fill="#c0caf5" font-weight="600">~3%</text>
+
+    <!-- Tcl 1% -->
+    <circle cx="32" cy="168" r="5" fill="#e0af68"/>
+    <text x="46" y="172" fill="#e0e8ff" font-weight="600">Tcl</text>
+    <rect x="175" y="161" width="560" height="14" rx="7" fill="#24283b"/>
+    <rect x="175" y="161" width="12" height="14" rx="6" fill="#e0af68">
+      <animate attributeName="width" from="0" to="12" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="752" y="172" fill="#c0caf5" font-weight="600">~1%</text>
+
+    <!-- TL-Verilog 1% -->
+    <circle cx="32" cy="202" r="5" fill="#f7768e"/>
+    <text x="46" y="206" fill="#e0e8ff" font-weight="600">TL-Verilog</text>
+    <rect x="175" y="195" width="560" height="14" rx="7" fill="#24283b"/>
+    <rect x="175" y="195" width="12" height="14" rx="6" fill="#f7768e">
+      <animate attributeName="width" from="0" to="12" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="752" y="206" fill="#c0caf5" font-weight="600">~1%</text>
+
+    <!-- Python 1% -->
+    <circle cx="32" cy="236" r="5" fill="#7dcfff"/>
+    <text x="46" y="240" fill="#e0e8ff" font-weight="600">Python</text>
+    <rect x="175" y="229" width="560" height="14" rx="7" fill="#24283b"/>
+    <rect x="175" y="229" width="12" height="14" rx="6" fill="#7dcfff">
+      <animate attributeName="width" from="0" to="12" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="752" y="240" fill="#c0caf5" font-weight="600">~1%</text>
+
+    <text x="24" y="268" fill="#565f89" font-size="11.5"># Hardware-first distribution across 18 GitHub repositories</text>
+  </g>
+</svg>
