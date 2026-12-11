@@ -54,6 +54,13 @@
 
 ### `$ ls ~/projects`
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-map-dark.svg" />
+    <img src="assets/project-map-light.svg" width="100%" alt="Neural network project map connecting MOHANAPRIYANP16 Verilog, RISC-V, FPGA, and RTL-to-GDSII repositories" />
+  </picture>
+</div>
+
 - **`drwx`** [**`I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini`**](https://github.com/MOHANAPRIYANP16/I2C-SSD1306-OLED-Interfacing-with-VSDSquadron-FPGA-Mini) — FPGA-based SSD1306 OLED (0.96", 128×64) I2C interface (`★ 4` · Featured)
 - **`drwx`** [**`zero_error_rv32`**](https://github.com/MOHANAPRIYANP16/zero_error_rv32) — RISC-V RV32 core
 - **`drwx`** [**`RISC_v_single_cycle`**](https://github.com/MOHANAPRIYANP16/RISC_v_single_cycle) — Single-cycle RISC-V processor
@@ -61,9 +68,9 @@
 - **`drwx`** [**`kalam_repo`**](https://github.com/MOHANAPRIYANP16/kalam_repo) & [**`kalam_assignments`**](https://github.com/MOHANAPRIYANP16/kalam_assignments) — Digital design and hardware coursework repositories
 
 <details>
-<summary><code>$ tree -L 1 ~/projects --info</code> (open interactive project showcase)</summary>
+<summary><code>$ tree -L 1 ~/projects --info</code> (open interactive neural project map)</summary>
 <br />
-Explore animated scroll reveals, live counter transitions, interactive project cards, and manual Dark/Light theme switching on the <a href="https://mohanapriyanp16.github.io/MOHANAPRIYANP16/"><strong>GitHub Pages Interactive Portfolio</strong></a>.
+Explore the interactive neural network graph with live hover inspection, scroll reveals, animated counters, and manual Dark/Light theme switching on the <a href="https://mohanapriyanp16.github.io/MOHANAPRIYANP16/"><strong>GitHub Pages Interactive Portfolio</strong></a>.
 </details>
 
 <div align="center">
@@ -86,12 +93,12 @@ Explore animated scroll reveals, live counter transitions, interactive project c
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MOHANAPRIYANP16&show_icons=true&theme=tokyonight&bg_color=16161e&border_color=2f3549&title_color=7aa2f7&icon_color=9ece6a&text_color=c0caf5" />
-    <img src="https://github-readme-stats.vercel.app/api?username=MOHANAPRIYANP16&show_icons=true&theme=solarized_light&bg_color=fdf6e3&border_color=d5c4a1&title_color=268bd2&icon_color=79740e&text_color=3c3836" width="410" alt="GitHub statistics card for MOHANAPRIYANP16" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOHANAPRIYANP16&theme=tokyonight" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOHANAPRIYANP16&theme=solarized" height="185" alt="GitHub statistics card for MOHANAPRIYANP16" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MOHANAPRIYANP16&theme=tokyonight&background=16161e&border=2f3549&ring=7aa2f7&fire=e0af68&currStreakLabel=9ece6a" />
-    <img src="https://streak-stats.demolab.com/?user=MOHANAPRIYANP16&theme=solarized-light&background=fdf6e3&border=d5c4a1&ring=268bd2&fire=b58900&currStreakLabel=79740e" width="410" alt="GitHub contribution streak card for MOHANAPRIYANP16" />
+    <img src="https://streak-stats.demolab.com/?user=MOHANAPRIYANP16&theme=solarized-light&background=fdf6e3&border=d5c4a1&ring=268bd2&fire=b58900&currStreakLabel=79740e" height="185" alt="GitHub contribution streak card for MOHANAPRIYANP16" />
   </picture>
 </div>
 
